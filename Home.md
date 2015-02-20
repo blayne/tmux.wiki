@@ -47,6 +47,11 @@ Zoom in/out on the current pane:
 Switch tmux sessions from within a session:  
 ``` PREFIX s```
 
+Boot other users from a tmux session (especially if they have low resolution):  
+``` PREFIX D```
+
+Then select the offending user. To cancel, hit ```ESC```.
+
 ### tmux files
 
 **~/.tmux.conf - tmux configuration file**
