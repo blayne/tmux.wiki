@@ -29,27 +29,27 @@ Detach a tmux session and drop back to a shell:
  PREFIX d
 ```
 
-Rename a window:
+Rename a window:  
 ``` PREFIX ,```
 
-Vertical split:
+Vertical split:  
 ``` PREFIX "```
 
-Horizontal split:
+Horizontal split:  
 ``` PREFIX %```
 
-Cycle through split windows:
+Cycle through split windows:  
 ``` PREFIX o```
 
-Zoom in/out on the current pane:
+Zoom in/out on the current pane:  
 ``` PREFIX z```
 
-Switch tmux sessions from within a session:
+Switch tmux sessions from within a session:  
 ``` PREFIX s```
 
 ### tmux files
 
-'''~/.tmux.conf - tmux configuration file'''
+**~/.tmux.conf - tmux configuration file**
 
 ```
 # remap prefix to Control + a
