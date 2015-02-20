@@ -8,7 +8,7 @@ Attach to a running session:
 ``` tmux attach -t <name>```
 
 Default PREFIX for shortcuts:  
-    CTRL+b
+```    CTRL+b```
 
 Create a new window:  
 ``` PREFIX c```
