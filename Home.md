@@ -80,5 +80,5 @@ neww -n <window3 title> "<command>"
 selectw -t 0 
 ```
 
-**Starting tmux with the session file**
+**Starting tmux with the session file**  
 ``` tmux source-file ~/.tmux/sessionInfrastructure```
