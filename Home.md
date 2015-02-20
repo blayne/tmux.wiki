@@ -1,28 +1,28 @@
-Starting a new session:
+Starting a new session:  
 ``` tmux new -s <name>```
 
-Listing sessions:
+Listing sessions:  
 ``` tmux list-sessions```
 
-Attach to a running session:
+Attach to a running session:  
 ``` tmux attach -t <name>```
 
-Default PREFIX for shortcuts:
+Default PREFIX for shortcuts:  
 ``` CTRL+b```
 
-Create a new window:
+Create a new window:  
 ``` PREFIX c```
 
-Switching windows:
+Switching windows:  
 ``` PREFIX <window #>```
 
-Listing windows:
+Listing windows:  
 ``` PREFIX w```
 
-Cycle through windows:
+Cycle through windows:  
 ``` PREFIX n```
 
-Detach a tmux session and drop back to a shell:
+Detach a tmux session and drop back to a shell:  
 ```
  tmux detach
  or
